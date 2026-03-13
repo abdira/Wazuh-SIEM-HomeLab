@@ -194,5 +194,5 @@ Explore each module in detail. Each folder contains a dedicated `README.md` with
 
 
 
-\*This project was created as part of my application for the KNB Scholarship for a Master's in Information Security.\*
+
 
